@@ -7,3 +7,118 @@ header{
     position: sticky;
     top: 0;
 }
+
+body{
+    background-color: beige;
+}
+
+.desHero{
+    background-image: linear-gradient(to right ,rgba(0, 0, 0, 0.6),rgba(209, 87, 43, 0.2) 100%), url(../images/destination/pexels-axp-photography-500641970-18934703.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 95%;
+    height: 400px;
+    max-width: 1400px;
+    border-radius: 15px;
+    margin: 20px auto;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.heroContent{
+    color: beige;
+}
+
+.heroContent h1{
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+.heroContent p{
+    font-size: 30px;
+}
+
+.places{
+    padding: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.places h2{
+    font-size: 50px;
+    text-align: left;
+    color: rgb(108, 46, 11);
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+
+.gridPic{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 50px;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: rgb(240, 222, 188);
+}
+
+.card:hover{
+    box-shadow: 0 5px 15px rgb(5 6 2/50%);
+}
+
+.card img{
+    width: 100%;
+    height: 300px;
+    border-bottom: 4px solid rgb(121, 84, 9);
+    object-fit: cover;
+}
+
+.cardText{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    color: rgb(108, 46, 11);
+    padding: 15px;
+}
+.cardText h3{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.cardText p{
+    font-size: 26px;
+    margin-bottom: 10px;
+    display: none;
+}
+
+.card:hover .cardText p{
+    display: block;
+}
+
+
+.cardText a{
+    color: brown;
+    margin-bottom: 10px;
+
+}
+
+@media(max-width:600px){
+    .gridPic{
+        grid-template-columns: 1fr;
+    }
+    .heroContent h{
+        font-size: 20px;
+    }
+
+    .desHero{
+        height: 300px;
+    }
+}
+
+
