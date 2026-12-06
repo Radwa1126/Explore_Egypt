@@ -1,0 +1,129 @@
+* {
+    -webkit-box-sizing: border-box  ;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    margin: 0;
+    border: 0;
+}
+body{
+    font-family:cursive;
+background-color: antiquewhite;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.parent{
+    padding: 10px;
+    background-color:antiquewhite;
+}
+.conainer{
+  height: 20px;
+    width: 1200px;
+    padding-left: 15px;
+    padding-left: 15px;
+    margin: auto;
+    margin-left: auto;
+    margin-right: auto;
+}
+.parent .conainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.page {
+background-image:url(img/head2.jpeg) ; 
+background-size: cover;   
+hight:calc(100vh -64px);
+padding: 10px;
+height: 400px;
+display:flex;
+position: relative;
+justify-content:flex-start;
+align-items: flex-start;
+background-attachment: fixed;
+}
+.page .text {
+
+color: aliceblue;
+font-size: 30px;
+}
+.letter h1{
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+}
+.links ul li a{
+    color: rgb(113, 25, 33);
+    text-decoration: none;
+    padding: 10px;
+    margin: 5px;
+    font-size: 18px;
+    
+}
+.links ul li a:hover {
+    color: rgba(54, 24, 172, 0.815);
+    text-decoration: underline;
+}
+.Savory{
+    background-color: antiquewhite;
+}
+.Savory h2{
+    text-align: center;
+}
+.Savory .cards{
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 80px;
+}
+.Savory .cards .card{
+    width:325px ;
+    background-color:rgba(134, 115, 86, 0.632);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px rgba(71, 8, 8, 0.895);
+    margin: 20px;
+}
+.card-content p {
+    display: none;
+}
+
+
+.card-content .read-link {
+    color: rgb(113, 25, 33);
+    text-decoration: underline;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.card-content .desc {
+    display: none;
+    margin-top: 3px;
+}
+
+.card-content .btn:hover + .desc {
+    display: block;
+}
+.Savory .cards .card img{
+        width: 100%;
+    height: auto;
+}
+.Savory .cards .card .card-content {
+    padding: 16px;
+}
+.Savory .cards .card .card-content .btn{
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: rgb(49, 14, 14);
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 16px;
+    color: aliceblue;
+
+
+}
