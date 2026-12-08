@@ -4,19 +4,17 @@
     box-sizing: border-box;        
 }
 body{
-    background-color: beige;
+    background-color: #F6EBDD;
 }
 header{
-    width: 100%;
-    background-color: rgb(255, 255, 179);
+     width: 100%;
+    background-color: #75452D;
     position: fixed;
-    z-index: 10; 
     display: flex;
     justify-content: space-between;
+    z-index: 1;
     padding: 10px 50px;  /*top&bottom  left&right*/
     border-radius: 20px ;
-    border-bottom: 3px solid brown;
-    align-items: center;
 }
 nav{
     display: flex;
@@ -25,13 +23,15 @@ nav{
     gap: 20px;
 
 }
-nav a{
+nav a , footer a{
     text-decoration: none;
-    color:  brown;
+    color:  #F6EBDD;
+    margin: auto;
+    padding-left: 20px;
 }
-nav a:hover{
-    color: black;
-    text-shadow: 0px 15px 10px rgb(255, 238, 3);
+nav a:hover,footer a:hover{
+    color: #D3A45B;
+    text-shadow: 0px 15px 10px #D5AE58;
 }
 
 .logo{
@@ -46,14 +46,20 @@ nav a:hover{
 .text1{
     font-size:x-large;
     font-weight: bold;
+    color: #F6EBDD;
 }
 .text2{
-    color: brown;
+    color: #D3A45B;
     font-weight: bolder;
 }
+
 .hero{
-     padding: 100px 100px; 
-    background-image: url(../images/home/hero4.png);
+    padding: 100px 100px; 
+    background-image: linear-gradient(
+            to right,
+            rgba(45, 29, 20, 0.65),
+            rgba(45, 29, 20, 0.281)
+        ),url(../images/home/hero5.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     min-height: 100vh;
@@ -63,10 +69,10 @@ nav a:hover{
 }
 
 .txt1,.txt3{
-    color: beige;
+    color:#F6EBDD;
 }
 .txt2{
-    color: gold;
+    color: #D3A45B;
 }
 .txt1,.txt2{
     font-size: 80px;
@@ -76,20 +82,125 @@ nav a:hover{
 }
 
 .button{
-    background-color:rgb(255, 255, 179) ;
+    background-color:#75452D ;
     padding: 15px;
     border-radius: 30px;
 }
 .button:hover{
-    background-color:gold ;
-    box-shadow:  0px 0px 20px brown ;
-    color: black;
+    /* background-color:gold ; */
+    box-shadow:  0px 0px 20px #B66B45;
 }
 .button a{
-    color: brown;
+    color:  #F6EBDD;
     text-decoration: none;
+    font-weight: bold;
 }
 .button a:hover{
-    color: black;
+    color: #D3A45B;
+}
+
+.welcome_plan{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+    padding: 20px;
+    text-align: center;
+    line-height: 50px;
+    letter-spacing: 2px;
+}
+.photo_card{
+    background-color: #E9D2B3 ;
+    width: 400px;
+    height: 300px;
+    border-radius: 10px;
+    margin: 15px;
+    padding: 15px;
+    box-shadow:  0px 0px 5px #F5F0E6; 
+}
+.photo_card img{
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;  
+}
+
+.title{
+    color: #713F27;
+    font-size: 30px;
+}
+
+hr {
+    border: none;
+    height: 3px;
+    background-color: #C49A6C;
+    box-shadow: 0px 0px 20px #a35f16;
+    margin: 20px;
+}
+.hook{
+    text-align: center;
+}
+.hook h3{
+    text-align: center;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: auto;
+}
+.card{
+    background-color: #E9D2B3 ;
+    width: 400px;
+    height: 400px;
+    border-radius: 10px;
+    margin: 15px;
+    padding: 15px;
+    box-shadow:  0px 0px 5px  #a35f16;;
+    
+}
+.card:hover{
+    transform: scale(1.03);
+}
+.card img{
+    height: 50%;
+    width: 100%;
+    border-radius: 10px;
+}
+/* .card_describtion h3{
+    color: #593820;
+    font-size: 30px;
+
+} */
+ .paragraghs{
+     font-size: 20px;
+    font-weight: bold;
+    color:  #39291F;
+ }
+/* .card_describtion p{
+    font-size: 20px;
+    font-weight: bold;
+    color:  #3D3027;
+} */
+.card_describtion a ,.welcome_plan a{
+    color: #593820;
+    text-decoration: none;
+    font-weight: bold;
+}
+.card_describtion a:hover,.welcome_plan a:hover{
+     color: #C6A15B;
+    text-shadow: 0px 15px 10px #C6A15B;
+}
+
+footer{
+    width: 100%;
+    background-color: #75452D;
+    padding: 10px 50px;  /*top&bottom  left&right*/
+}
+.footer_container{
+    width: 100%;
+    background-color: #75452D;
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
 }
 
