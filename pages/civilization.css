@@ -1,51 +1,14 @@
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-body {
-  font-family: cursive;
-  background-color: antiquewhite;
-  color: #2c2416;
-}
+
 .container {
   width: 90%;
   max-width: 1200px;
   margin: auto;
 }
-.navbar {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  padding: 10px 0;
-  background-color: #f7f4ec;
-  border-bottom: 1px solid #c59b27;
-}
-.nav-content, .footer-content {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 15px;
-}
+
 .brand {
   color: #24211b;
   text-decoration: none;
-  font-size: 0.9rem;
-}
-.nav-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-}
-.nav-links a {
-  color: #363128;
-  text-decoration: none;
-  font-size: 0.85rem;
-}
-.nav-links a:hover, .nav-links a.active {
-  color: #9a7414;
-  font-weight: bold;
+  font-size: 20px;
 }
 .search-btn {
   width: 30px;
@@ -62,7 +25,6 @@ body {
   width: 100%;
   height: 380px;
   background: url('../images/civilization/pyramids.jpeg') center / cover;
-  border-bottom: 3px solid #c59b27;
 }
 .hero-overlay, .legacy-finale::before {
   content: '';
@@ -80,7 +42,7 @@ body {
   display: inline-block;
   margin-bottom: 8px;
   color: #e6c76e;
-  font-size: 0.8rem;
+  font-size: 15px;
   font-weight: bold;
 }
 .hero-content h1 {
@@ -90,11 +52,6 @@ body {
 .hero-content p {
   color: #eae2d3;
   margin-bottom: 14px;
-}
-.hero-divider {
-  width: 85px;
-  height: 3px;
-  background-color: #c59b27;
 }
 .main-section {
   width: 100%;
@@ -113,11 +70,6 @@ body {
 .section-title {
   font-size: 1.35rem;
   white-space: nowrap;
-}
-.gold-line {
-  width: 100%;
-  height: 2px;
-  background-color: #c59b27;
 }
 .cards-grid {
   display: grid;
@@ -228,27 +180,6 @@ body {
   border-top: 1px solid #c59b27;
   font-size: 0.78rem;
   font-weight: bold;
-}
-.footer {
-  width: 100%;
-  padding: 20px 0;
-  background-color: #1e2e22;
-  color: #f5efe2;
-  border-top: 3px solid #c59b27;
-}
-.footer-left, .social-links, .footer-links {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-.footer a {
-  color: #eae2d3;
-  text-decoration: none;
-  font-size: 0.85rem;
-}
-.footer a:hover {
-  color: #e6c76e;
 }
 @media (max-width: 992px) {
   .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

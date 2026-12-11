@@ -1,0 +1,127 @@
+
+/* title Section */
+.title {
+    height: 250px;
+    background-image:
+    linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url("../images/planTrip/planTrip.jpeg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: flex-s
+}    
+
+.title-text {
+    color: white;
+}
+
+.title h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.title p {
+    font-size: 18px;
+}
+
+/* Main Section */
+main {
+    padding: 40px 7%;
+}
+
+.trip-section {
+    display:flex ;
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* Form Card */
+.trip-form {
+    background-color:  rgb(240, 222, 188);
+    padding: 25px;
+    border-radius: 15px;
+    flex: 2;
+}
+
+.trip-form h2 {
+    margin-bottom: 10px;
+}
+
+.trip-form p {
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    margin: 12px 0 7px;
+    font-weight: bold;
+}
+
+form input:not([type="checkbox"]),
+form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c8a77c;
+    border-radius: 7px;
+    background-color: beige;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form-row div {
+    flex: 1;
+    min-width: 0;
+}
+
+.checkboxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.checkboxes label {
+    font-weight: normal;
+}
+
+.checkboxes input {
+    accent-color: rgb(108, 46, 11);
+}
+
+button {
+    margin-top: 20px;
+    padding: 13px 25px;
+    background-color: rgb(108, 46, 11);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* About Card */
+.about {
+    background-color: rgb(240, 222, 188);
+    padding: 25px;
+    border-radius: 15px;
+    flex: 1;
+}
+
+.about h2,
+.about h3 {
+    margin-bottom: 15px;
+}
+
+.about p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.about ul {
+    padding-left: 20px;
+    line-height: 2;
+    margin-bottom: 20px;
+}

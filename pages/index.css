@@ -7,14 +7,13 @@ body{
     background-color: #F6EBDD;
 }
 header{
-     width: 100%;
+    width: 100%;
     background-color: #75452D;
     position: fixed;
     display: flex;
     justify-content: space-between;
     z-index: 1;
     padding: 10px 50px;  /*top&bottom  left&right*/
-    border-radius: 20px ;
 }
 nav{
     display: flex;
