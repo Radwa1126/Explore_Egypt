@@ -174,17 +174,4 @@ nav a:hover,footer a:hover{
     text-shadow: 0px 15px 10px #D5AE58;
 }
 
-@media(max-width:600px){
-    .gridPic{
-        grid-template-columns: 1fr;
-    }
-    .heroContent h{
-        font-size: 20px;
-    }
-
-    .desHero{
-        height: 300px;
-    }
-}
-
 

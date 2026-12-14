@@ -1,32 +1,11 @@
-.parent{
-    padding: 10px;
-    background-color:antiquewhite;
-}
-.conainer{
-    height: 20px;
-    width: 1200px;
-    padding-left: 15px;
-    padding-left: 15px;
-    margin: auto;
-    margin-left: auto;
-    margin-right: auto;
-}
-.parent .conainer{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-}
 .page {
-background-image:url(../images/food/head2.jpeg) ; 
+background-image:  linear-gradient(
+            to right,
+            rgba(45, 29, 20, 0.65),
+            rgba(45, 29, 20, 0.281)
+        ),url(../images/food/head2.jpeg) ; 
 background-size: cover;  
-padding: 10px;
 height: 400px;
-display:flex;
-position: relative;
-justify-content:flex-start;
-align-items: flex-start;
-background-attachment: fixed;
 }
 .page .text {
 color: aliceblue;
@@ -56,9 +35,6 @@ font-size: 30px;
     text-align: center;
 }
 .Savory .cards{
-    margin: 0;
-    padding: 0px;
-    box-sizing: border-box;
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
@@ -81,19 +57,19 @@ font-size: 30px;
     color: rgb(113, 25, 33);
     text-decoration: underline;
     font-size: 16px;
-    cursor: pointer;
 }
 
-.card-content .desc {
+
+.desc {
     display: none;
     margin-top: 3px;
 }
 
-.card-content .btn:hover + .desc {
+.card:hover .desc {
     display: block;
 }
 .Savory .cards .card img{
-        width: 100%;
+    width: 100%;
     height: auto;
 }
 .Savory .cards .card .card-content {
@@ -107,7 +83,5 @@ font-size: 30px;
     border-radius: 4px;
     margin-top: 16px;
     color: aliceblue;
-
-
 }
 

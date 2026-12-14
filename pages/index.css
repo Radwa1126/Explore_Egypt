@@ -86,7 +86,6 @@ nav a:hover,footer a:hover{
     border-radius: 30px;
 }
 .button:hover{
-    /* background-color:gold ; */
     box-shadow:  0px 0px 20px #B66B45;
 }
 .button a{

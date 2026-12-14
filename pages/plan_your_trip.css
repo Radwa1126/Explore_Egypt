@@ -4,12 +4,11 @@
     background-image:
     linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
     url("../images/planTrip/planTrip.jpeg");
-
     background-size: cover;
     background-position: center;
-
     display: flex;
-    align-items: flex-s
+    align-items: flex-start;
+    padding: 40px ;
 }    
 
 .title-text {
@@ -115,12 +114,10 @@ button {
 }
 
 .about p {
-    line-height: 1.7;
     margin-bottom: 15px;
 }
 
 .about ul {
     padding-left: 20px;
-    line-height: 2;
     margin-bottom: 20px;
 }
