@@ -24,7 +24,6 @@
     font-size: 18px;
 }
 
-/* Main Section */
 main {
     padding: 40px 7%;
 }
@@ -35,7 +34,6 @@ main {
     align-items: stretch;
 }
 
-/* Form Card */
 .trip-form {
     background-color:  rgb(240, 222, 188);
     padding: 25px;
@@ -100,7 +98,6 @@ button {
     cursor: pointer;
 }
 
-/* About Card */
 .about {
     background-color: rgb(240, 222, 188);
     padding: 25px;
